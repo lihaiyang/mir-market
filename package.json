@@ -1,0 +1,19 @@
+{
+  "name": "mir-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MIR IDE Official & Community Plugin Market Index",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lihaiyang/mir-market.git"
+  },
+  "license": "MIT"
+}

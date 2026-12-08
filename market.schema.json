@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/lihaiyang/mir-market/main/market.schema.json",
+  "title": "MIR Plugin Market Index",
+  "description": "Schema for MIR IDE official and third-party plugin market index files (market.json).",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "version",
+    "name",
+    "plugins"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$",
+      "description": "Index schema semantic version (e.g. 1.0.0)."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$",
+      "description": "Market index revision in semver format."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable name of the plugin market."
+    },
+    "description": {
+      "type": "string",
+      "description": "Short summary describing this plugin market."
+    },
+    "homepage": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Homepage URL of the market repository or documentation."
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the index was last updated."
+    },
+    "plugins": {
+      "type": "array",
+      "description": "List of available plugins in this market.",
+      "items": {
+        "$ref": "#/$defs/pluginEntry"
+      }
+    }
+  },
+  "$defs": {
+    "semver": {
+      "type": "string",
+      "pattern": "^v?\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"
+    },
+    "pluginId": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128,
+      "pattern": "^(?:[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)+|[a-z][a-z0-9]*(?:-[a-z0-9]+)*)$",
+      "description": "Unique plugin ID in kebab-case (e.g. mir-mail) or reverse-domain notation (e.g. com.mir.agent-manager)."
+    },
+    "capability": {
+      "type": "string",
+      "enum": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "rightPanel",
+        "tab",
+        "mainProcess"
+      ]
+    },
+    "pluginEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "version"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "gitUrl"
+          ]
+        },
+        {
+          "required": [
+            "dirPath"
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/pluginId"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display name of the plugin."
+        },
+        "version": {
+          "$ref": "#/$defs/semver",
+          "description": "Plugin version in semver format (must match plugin.json)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Concise description of what the plugin provides."
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Author or organization name."
+        },
+        "homepage": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Documentation or repository homepage URL."
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Searchable lowercase tags."
+        },
+        "capabilities": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/capability"
+          },
+          "description": "Declared MIR extension capabilities."
+        },
+        "engines": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mir": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Compatible MIR IDE version range (e.g. >=0.3.33)."
+            }
+          }
+        },
+        "gitUrl": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?:https?://|git\\+https?://|ssh://|git@)",
+          "description": "Git repository URL used by MIR for shallow-clone installation."
+        },
+        "subPath": {
+          "type": "string",
+          "description": "Optional relative subdirectory within the Git repository containing plugin.json."
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional Git branch or tag to clone."
+        },
+        "dirPath": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Local directory path (supports ~/ expansion) for local/private distribution."
+        },
+        "intranetOnly": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether the plugin requires an intranet environment or user-supplied custom Git URL on install."
+        },
+        "icon": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Icon URL, emoji, or built-in icon identifier."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX license identifier (e.g. MIT, Apache-2.0)."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "./market.schema.json",
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "name": "MIR Official Market",
+  "description": "MIR IDE 官方与社区精选插件市场索引",
+  "homepage": "https://github.com/lihaiyang/mir-market",
+  "updatedAt": "2026-04-20T00:00:00.000Z",
+  "plugins": [
+    {
+      "id": "mir-mail",
+      "name": "Mail",
+      "version": "0.1.0",
+      "description": "多邮箱收发与 AI 邮件助手插件：支持 QQ/163/Gmail/自定义 IMAP+SMTP、三栏邮件工作台、HTML 安全渲染、附件查看与内置 MCP Server。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-mail",
+      "gitUrl": "https://github.com/lihaiyang/mir-mail.git",
+      "tags": [
+        "email",
+        "productivity",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    }
+  ]
+}
