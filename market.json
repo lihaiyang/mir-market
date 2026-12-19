@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/lihaiyang/mir-market",
-  "updatedAt": "2026-12-19T15:13:35.000Z",
+  "updatedAt": "2026-12-19T15:47:45.000Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -255,6 +255,114 @@
         "encryption",
         "mcp",
         "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-rss",
+      "name": "RSS",
+      "version": "0.1.0",
+      "description": "RSS/Atom 订阅与早报插件：多源轮询去重、每日早报汇总成一条事件推给 Mirai、轻量侧栏面板与 4 个 MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-rss",
+      "gitUrl": "https://github.com/lihaiyang/mir-rss.git",
+      "tags": [
+        "rss",
+        "feeds",
+        "digest",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-vault",
+      "name": "Vault",
+      "version": "0.1.0",
+      "description": "密钥保险箱插件：把 token / 密码 / 授权码交给系统 Keychain（或降级为 scrypt+AES-256-GCM 加密文件）保管，提供 4 个 MCP 工具 + 侧栏面板，每次读取都写审计日志。",
+      "author": "MIR Community",
+      "icon": "🔐",
+      "homepage": "https://github.com/lihaiyang/mir-vault",
+      "gitUrl": "https://github.com/lihaiyang/mir-vault.git",
+      "tags": [
+        "vault",
+        "secrets",
+        "keychain",
+        "security",
+        "mcp"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-usage",
+      "name": "Usage",
+      "version": "0.1.0",
+      "description": "Token 用量与成本面板插件：只读聚合 MIR 的 ACP 用量账本，按天/按模型汇总调用次数、输入输出 token、缓存命中与思考 token，提供轻量侧栏面板与 MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-usage",
+      "gitUrl": "https://github.com/lihaiyang/mir-usage.git",
+      "tags": [
+        "usage",
+        "tokens",
+        "cost",
+        "stats",
+        "mcp"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-flashcard",
+      "name": "Cards",
+      "version": "0.1.0",
+      "description": "知识卡片 + 间隔重复插件：简化 SM-2 调度、每日到卡投递 Mirai、侧栏卡片面板与 4 个 MCP 工具（新增/到期/看答案/评分），可从 note 的 #card 段落导入。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-flashcard",
+      "gitUrl": "https://github.com/lihaiyang/mir-flashcard.git",
+      "tags": [
+        "flashcard",
+        "srs",
+        "learning",
+        "knowledge",
+        "mcp"
       ],
       "capabilities": [
         "mcpServers",
