@@ -5,13 +5,13 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/lihaiyang/mir-market",
-  "updatedAt": "2026-04-20T00:00:00.000Z",
+  "updatedAt": "2026-12-19T14:54:06.000Z",
   "plugins": [
     {
       "id": "mir-mail",
       "name": "Mail",
-      "version": "0.1.0",
-      "description": "多邮箱收发与 AI 邮件助手插件：支持 QQ/163/Gmail/自定义 IMAP+SMTP、三栏邮件工作台、HTML 安全渲染、附件查看与内置 MCP Server。",
+      "version": "0.2.0",
+      "description": "多邮箱收发与 AI 邮件助手插件：支持 QQ/163/Gmail/自定义 IMAP+SMTP、三栏邮件工作台、HTML 安全渲染、附件查看、跨 Mir 邮件协同（MIR 专属文件夹隔离 + IMAP IDLE 近实时收信）与内置 MCP Server。",
       "author": "MIR Community",
       "homepage": "https://github.com/lihaiyang/mir-mail",
       "gitUrl": "https://github.com/lihaiyang/mir-mail.git",
@@ -24,6 +24,56 @@
       "capabilities": [
         "mcpServers",
         "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-calendar",
+      "name": "Calendar",
+      "version": "0.1.0",
+      "description": "ICS 订阅日历插件：聚合多个 iCal 订阅链接（飞书/Google/Apple 均可导出），会前提醒与当日日程摘要自动投递给 Mirai，附轻量全局面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-calendar",
+      "gitUrl": "https://github.com/lihaiyang/mir-calendar.git",
+      "tags": [
+        "calendar",
+        "ics",
+        "schedule",
+        "reminder",
+        "ai"
+      ],
+      "capabilities": [
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-clipper",
+      "name": "Clip",
+      "version": "0.1.0",
+      "description": "网页剪藏插件：一键把内置浏览器标签页或手动粘贴的 URL 正文提取为 Markdown（YAML frontmatter + 索引），可选投递 Mirai 后台分身做摘要归档，附 MCP Server。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-clipper",
+      "gitUrl": "https://github.com/lihaiyang/mir-clipper.git",
+      "tags": [
+        "clipper",
+        "markdown",
+        "web",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
         "rules",
         "globalPanel",
         "mainProcess"
