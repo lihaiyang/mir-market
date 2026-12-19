@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/lihaiyang/mir-market",
-  "updatedAt": "2026-12-19T15:47:45.000Z",
+  "updatedAt": "2026-12-19T16:11:47.623Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -363,6 +363,114 @@
         "learning",
         "knowledge",
         "mcp"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-todo",
+      "name": "Todo",
+      "version": "0.1.0",
+      "description": "个人待办清单插件：~/.mir/mir-todo/todos.json 存待办（原子写 + 串行锁），每天定时把待办摘要投递给 Mirai（今日到期 / 逾期），只读对齐 MIR 任务账本，提供 4 个 MCP 工具（新增/列出/完成/删除）与轻量侧栏面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-todo",
+      "gitUrl": "https://github.com/lihaiyang/mir-todo.git",
+      "tags": [
+        "todo",
+        "tasks",
+        "reminder",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-eyecare",
+      "name": "Eyecare",
+      "version": "0.1.0",
+      "description": "护眼与久坐提醒插件：单计时器调度 20-20-20 护眼（默认每 20 分钟）与久坐起身（默认每 50 分钟）提醒，低优先级静默投递给 Mirai（不抢焦点、不弹模态），支持暂停 30/60 分钟与「今天不再提醒」，附紧凑纯文字侧栏面板与只读 MCP 工具 eyecare_status。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-eyecare",
+      "gitUrl": "https://github.com/lihaiyang/mir-eyecare.git",
+      "tags": [
+        "eyecare",
+        "health",
+        "reminder",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-memory",
+      "name": "Memory",
+      "version": "0.1.0",
+      "description": "Mirai 长期记忆可视化插件：解析核心记忆 ~/.mir/assistant-memory.md 与归档目录，侧栏面板支持章节/归档浏览、关键词检索与条目编辑（改写前自动备份 + 原子写），提供 memory_overview / memory_search / memory_read_archive / memory_append 4 个 MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-memory",
+      "gitUrl": "https://github.com/lihaiyang/mir-memory.git",
+      "tags": [
+        "memory",
+        "markdown",
+        "knowledge",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-stock",
+      "name": "Stock",
+      "version": "0.1.0",
+      "description": "自选行情盯盘插件：基于免 key 公开端点（CoinGecko 加密货币 / 腾讯行情美股 / 新浪行情 A 股）拉取自选标的现价与涨跌幅，每日收盘摘要投递给 Mirai，涨跌超阈值提醒（状态变化才提醒），提供 2 个 MCP 工具（stock_quote / stock_watchlist）与轻量侧栏面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-stock",
+      "gitUrl": "https://github.com/lihaiyang/mir-stock.git",
+      "tags": [
+        "stock",
+        "quotes",
+        "alerts",
+        "mcp",
+        "ai"
       ],
       "capabilities": [
         "mcpServers",
