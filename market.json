@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/lihaiyang/mir-market",
-  "updatedAt": "2026-12-19T14:54:06.000Z",
+  "updatedAt": "2026-12-19T14:58:04.000Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -74,6 +74,33 @@
       ],
       "capabilities": [
         "mcpServers",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-note",
+      "name": "Note",
+      "version": "0.1.0",
+      "description": "用户与 Mirai 共同记录的备忘插件：纯 Markdown 笔记库（一笔记一文件，可 diff 可 git）、6 个 MCP 工具（列出/检索/读取/追加/改写/软删除）、rev 乐观锁防覆盖，附轻量全局侧栏面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-note",
+      "gitUrl": "https://github.com/lihaiyang/mir-note.git",
+      "tags": [
+        "notes",
+        "markdown",
+        "knowledge",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
         "rules",
         "globalPanel",
         "mainProcess"
