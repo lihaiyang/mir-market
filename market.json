@@ -5,7 +5,7 @@
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
   "homepage": "https://github.com/lihaiyang/mir-market",
-  "updatedAt": "2026-12-19T14:58:04.000Z",
+  "updatedAt": "2026-12-19T15:13:35.000Z",
   "plugins": [
     {
       "id": "mir-mail",
@@ -95,6 +95,164 @@
         "notes",
         "markdown",
         "knowledge",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-pet",
+      "name": "Pet",
+      "version": "0.1.0",
+      "description": "桌面宠物插件：透明置顶、不抢焦点且默认点击穿透的小精灵小窗，8 态状态机实时映射 Mirai / Agent 运行状态（等待批准 / 出错 / 重试 / 干活 / 思考 / 完成 / 待机 / 打盹），支持拖拽与托盘菜单。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-pet",
+      "gitUrl": "https://github.com/lihaiyang/mir-pet.git",
+      "tags": [
+        "pet",
+        "desktop",
+        "status",
+        "tray"
+      ],
+      "capabilities": [
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-monitor",
+      "name": "Monitor",
+      "version": "0.1.0",
+      "description": "站点 / 服务巡检插件：按各监控项自己的间隔轮询 HTTP 接口（状态码 / 包含 / 不包含 / 正则四种判定），仅在状态变化时通过事件通知 Mirai（异常与恢复各一次），附侧栏面板与 2 个 MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-monitor",
+      "gitUrl": "https://github.com/lihaiyang/mir-monitor.git",
+      "tags": [
+        "monitor",
+        "uptime",
+        "http",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-journal",
+      "name": "Journal",
+      "version": "0.1.0",
+      "description": "自动日记 / 时间线插件：每天定时把当天完成与进行中的任务、git 提交写成一篇纯 Markdown 日记（保留手写的备注段落），侧栏面板可查看与补写，并提供 journal_read / journal_list 两个只读 MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-journal",
+      "gitUrl": "https://github.com/lihaiyang/mir-journal.git",
+      "tags": [
+        "journal",
+        "timeline",
+        "markdown",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-weather",
+      "name": "Weather",
+      "version": "0.1.0",
+      "description": "天气与空气质量插件：基于 Open-Meteo（免费、无需 API key）拉取当前天气、未来 3 天预报与 AQI，每天早上把每日天气摘要投递给 Mirai，附 2 个 MCP 工具与轻量侧栏面板。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-weather",
+      "gitUrl": "https://github.com/lihaiyang/mir-weather.git",
+      "tags": [
+        "weather",
+        "forecast",
+        "aqi",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-standup",
+      "name": "Standup",
+      "version": "0.1.0",
+      "description": "日报 / 周报生成插件：只读 MIR 任务账本（可选汇总 git 提交标题），输出面向对外汇报的简洁 bullet 汇报稿，支持 MCP 工具与侧栏面板一键复制。",
+      "author": "MIR Community",
+      "icon": "🧾",
+      "homepage": "https://github.com/lihaiyang/mir-standup",
+      "gitUrl": "https://github.com/lihaiyang/mir-standup.git",
+      "tags": [
+        "report",
+        "standup",
+        "productivity",
+        "mcp",
+        "ai"
+      ],
+      "capabilities": [
+        "mcpServers",
+        "skills",
+        "rules",
+        "globalPanel",
+        "mainProcess"
+      ],
+      "engines": {
+        "mir": ">=0.3.33"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "mir-backup",
+      "name": "Backup",
+      "version": "0.1.0",
+      "description": "配置与数据备份插件：按保守白名单把 ~/.mir 的记忆与任务 / 定时数据打包成 tar.gz（可选 AES-256-GCM 加密），支持先列清单再二次确认的安全恢复与推送到私有 git 仓库，内置 3 个 backup_* MCP 工具。",
+      "author": "MIR Community",
+      "homepage": "https://github.com/lihaiyang/mir-backup",
+      "gitUrl": "https://github.com/lihaiyang/mir-backup.git",
+      "tags": [
+        "backup",
+        "restore",
+        "encryption",
         "mcp",
         "ai"
       ],
