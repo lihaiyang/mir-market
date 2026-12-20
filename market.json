@@ -113,7 +113,7 @@
     {
       "id": "mir-pet",
       "name": "Pet",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "桌面宠物插件：透明置顶、不抢焦点且默认点击穿透的小精灵小窗，8 态状态机实时映射 Mirai / Agent 运行状态（等待批准 / 出错 / 重试 / 干活 / 思考 / 完成 / 待机 / 打盹）；内置 4 套纯 SVG 形象（云朵星尘精灵 / 赛博软萌小猫 / 暖色系小狐狸 / 胶囊 OLED 机器人），右键点击循环切换、托盘「切换形象」单选，选择自动持久化；支持拖拽与托盘菜单。",
       "author": "MIR Community",
       "homepage": "https://github.com/lihaiyang/mir-pet",
