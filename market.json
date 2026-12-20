@@ -272,8 +272,8 @@
     {
       "id": "mir-rss",
       "name": "RSS",
-      "version": "0.1.0",
-      "description": "RSS/Atom 订阅与早报插件：多源轮询去重、每日早报汇总成一条事件推给 Mirai、轻量侧栏面板与 4 个 MCP 工具。",
+      "version": "0.2.0",
+      "description": "RSS/Atom 订阅与早报插件：多源轮询去重、内置 172 个实测精选源（12 分类）勾选批量导入、每日早报汇总成一条事件推给 Mirai、轻量侧栏面板与 4 个 MCP 工具。",
       "author": "MIR Community",
       "homepage": "https://github.com/lihaiyang/mir-rss",
       "gitUrl": "https://github.com/lihaiyang/mir-rss.git",
@@ -282,7 +282,8 @@
         "feeds",
         "digest",
         "mcp",
-        "ai"
+        "ai",
+        "catalog"
       ],
       "capabilities": [
         "mcpServers",
