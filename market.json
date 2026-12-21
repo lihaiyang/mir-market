@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "name": "MIR Official Market",
   "description": "MIR IDE 官方与社区精选插件市场索引",
-  "homepage": "https://github.com/lihaiyang/mir-market",
+  "homepage": "https://github.com/mir-forge/mir-market",
   "updatedAt": "2026-12-20T08:30:00.000Z",
   "plugins": [
     {

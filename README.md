@@ -1,6 +1,6 @@
 # MIR Plugin Market (`mir-market`)
 
-[MIR IDE](https://github.com/lihaiyang/mir) 的官方与社区插件市场索引仓库。
+[MIR IDE](https://github.com/mir-forge/mir) 的官方与社区插件市场索引仓库。
 
 ## 1. 市场定位与一键安装原理
 
@@ -60,8 +60,8 @@ MIR 客户端的一键安装与更新流程如下：
   "version": "0.1.0",
   "description": "多邮箱收发与 AI 邮件助手插件：支持 IMAP/SMTP、三栏邮件工作台与内置 MCP Server。",
   "author": "MIR Community",
-  "homepage": "https://github.com/lihaiyang/mir-mail",
-  "gitUrl": "https://github.com/lihaiyang/mir-mail.git",
+  "homepage": "https://github.com/mir-forge/mir-mail",
+  "gitUrl": "https://github.com/mir-forge/mir-mail.git",
   "tags": ["email", "productivity", "mcp", "ai"],
   "capabilities": ["mcpServers", "skills", "rules", "globalPanel", "mainProcess"],
   "engines": {

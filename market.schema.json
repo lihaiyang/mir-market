@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/lihaiyang/mir-market/main/market.schema.json",
+  "$id": "https://raw.githubusercontent.com/mir-forge/mir-market/main/market.schema.json",
   "title": "MIR Plugin Market Index",
   "description": "Schema for MIR IDE official and third-party plugin market index files (market.json).",
   "type": "object",
